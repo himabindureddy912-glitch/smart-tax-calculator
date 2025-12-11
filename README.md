@@ -40,5 +40,22 @@ Uses:
 
 Exports:
 - Tax summary report  
-- Full tax history report  
+- Full tax history report
+
+Technologies Used
+
+**Frontend**
+- HTML5
+- CSS3 (responsive design, animations)
+- JavaScript (dynamic UI & calculations)
+
+**Backend & Database**
+- Firebase Authentication
+- Firebase Firestore Database
+
+**PDF Libraries**
+- html2canvas
+- jsPDF
+
+
 
